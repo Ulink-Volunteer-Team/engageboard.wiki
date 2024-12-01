@@ -1,3 +1,5 @@
+# Welcome to the EngageBoard Wiki!
+
 👋 Hi! Welcome to the wiki of EngageBoard!
 
 ---
