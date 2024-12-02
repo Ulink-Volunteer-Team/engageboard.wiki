@@ -1,74 +1,79 @@
 # Volunteers
 
-> Volunteers are the people who volunteer and take part in various volunteering programmes.
+> Volunteers are individuals who participate in various volunteering programs. This page allows users to manage and search for volunteer records effectively.
 
-A volunteer (student) have following information:
+A volunteer (student) contains the following information:
 
-| Field | Field ID | Description |
-| --- | --- | --- |
-| Name | `name` | The name of the student. |
-| ID | `id` | The ID of the student. |
+| Field | Field ID | Description                   |
+|-------|----------|-------------------------------|
+| Name  | `name`   | The name of the student.      |
+| ID    | `id`     | The unique identifier for the student. |
 
 ---
 
-## Common operations
+## Common Operations
 
-The overview of the current student page is shown below:
+An overview of the *Volunteer* page is shown below:
 
-<img src="./assets/image.png" alt="image" />
+<img src="./assets/volunteer.png" alt="image" />
 
-### Search for a student
+---
 
-Currently, there are two approach for searching for a student:
+### Search for a Student
 
-1. Search by name
+There are two ways to search for a student's record:
 
-    Type the name of the student in the search box, a fuzzy search will be performed automatically.
+1. **Search by Name**  
+   - Enter the student's name in the search box.  
+   - A fuzzy search is automatically performed.  
+   - Matching results will be displayed in the list on the left.
 
-    The matching results will be displayed on the left.
+2. **Search by ID**  
+   - Click the search button with the magnifying glass icon.  
+   - Enter the student's ID.  
+   - The matched record will be displayed in the list.
 
-2. Search by ID
+---
 
-    Click the search button and enter the ID.
+### Add a New Student
 
-    The matched result will be displayed.
+Click the **Add** button to add a new student's record. Enter the required information, such as the student's name and ID.
 
-### Add a new student
+> [!IMPORTANT]  
+> The ID must be unique. If a duplicate ID is entered, the operation will fail.
 
-Click the add button to add a new student.
+> [!TIP]  
+> The newly added student will appear in the list but may not be at the top. Use the search feature to locate the student if needed.
 
-Enter the name and ID of the student.
+---
 
+### Delete Student Records
 
-> [!IMPORTANT]
-> The ID must be unique, otherwise the operation will fail.
+Click the **Delete** button to remove one or more selected student records.
 
-> [!TIP]
-> The newly added student will be displayed in the list, but may not be the first one. A fuzzy search can be performed to find the student.
+> [!WARNING]  
+> This action is irreversible and no confirmation dialog will be shown. Proceed with caution.
 
-### Delete some students
+> [!TIP]  
+> Multiple student records can be deleted at once using the multiple selection feature.
 
-Click the delete button to delete the selected students.
+---
 
-> [!WARNING]
-> The operation cannot be undone, no confirmation will be asked.
+### Update Student Information
 
-> [!TIP]
-> Multiple selection is supported.
+Click the **Update** button to edit the details of the selected student's record. Only one record can be updated at a time.
 
-### Update the information of a student
+---
 
-Click the update button to update the information of the selected student.
+### Enable Multiple Selection
 
-### About the multiple selection
+The multiple selection feature can be enabled or disabled using the toggle switch:  
 
-Multiple selection can be enabled by a switch. It supports the following operations:
+- **Enable multiple selection**: Allows selecting multiple student records for bulk operations, such as deleting.  
+- **Disable multiple selection**: Clears all selections except the first one.
 
-- Select all
-- Clear selection
-
-> [!NOTE]
-> When the switch is switched off, the current selection will be cleared, except for the first one.
+> [!NOTE]  
+> Disabling the multiple selection feature will automatically clear the current selection.
 
 ---
 
