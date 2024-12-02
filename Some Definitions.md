@@ -1,6 +1,6 @@
 # Some Definitions
 
-**EngageBoard** is a web application that allows you to record volunteer hours, recruitment information and more
+**EngageBoard** is a web application that allows you to track volunteer hours, recruitment information and more.
 
 Here is a list of some common keywords that might appear frequently in the wiki:
 
@@ -12,7 +12,7 @@ Here is a list of some common keywords that might appear frequently in the wiki:
 
 Sometimes referred to as "Students"
 
-> The entities who are volunteering, and participate in the various volunteer programs.
+> The people who volunteer and take part in various volunteering programmes.
 
 Fields of Volunteers:
 
@@ -32,7 +32,7 @@ type StudentType = {
 
 ### Recruitments
 
-> The recruitment information of the various volunteer programs.
+> The recruitments themselves or their information for the different volunteer programmes.
 
 Fields of Recruitments:
 
@@ -61,11 +61,11 @@ type RecruitmentDataType = {
 
 ### Volunteer Hours
 
-> The hours that the volunteers have volunteered in the various volunteer programs, in integers.
+> The number of hours the volunteer has volunteered in the different volunteer programmes, in integers.
 
 ### Event
 
-> An event is a linkage between a volunteer and a recruitment. In other words, an event is a record of a volunteer's volunteering in a particular recruitment.
+> An event is a link between a volunteer and a recruitment. In other words, an event is a record of a volunteer's involvement in a particular recruitment.
 
 Fields of Event:
 
