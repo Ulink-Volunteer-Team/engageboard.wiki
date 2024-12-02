@@ -39,19 +39,22 @@ Click the add button to add a new student.
 
 Enter the name and ID of the student.
 
-**Note**:
 
-- The ID must be unique, otherwise the operation will fail.
+> [!IMPORTANT]
+> The ID must be unique, otherwise the operation will fail.
 
-- The newly added student will be displayed in the list, but may not be the first one. A fuzzy search can be performed to find the student.
+> [!TIP]
+> The newly added student will be displayed in the list, but may not be the first one. A fuzzy search can be performed to find the student.
 
 ### Delete some students
 
 Click the delete button to delete the selected students.
 
-Warning: The operation cannot be undone, no confirmation will be asked.
+> [!WARNING]
+> The operation cannot be undone, no confirmation will be asked.
 
-Tip: Multiple selection is supported.
+> [!TIP]
+> Multiple selection is supported.
 
 ### Update the information of a student
 
@@ -64,7 +67,8 @@ Multiple selection can be enabled by a switch. It supports the following operati
 - Select all
 - Clear selection
 
-When the switch is switched off, the current selection will be cleared, except for the first one.
+> [!NOTE]
+> When the switch is switched off, the current selection will be cleared, except for the first one.
 
 ---
 
