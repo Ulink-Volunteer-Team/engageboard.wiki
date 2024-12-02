@@ -10,9 +10,7 @@ EngageBoard acts as the graphical user interface for the [Volunteer Statistics &
 
 ## Getting Started
 
-To get started, check out the [Getting Started](https://github.com/Ulink-Volunteer-Team/engageboard/wiki/Getting-Started) page.
-
-work in progress
+To get started, you can follow the steps on the [Getting Started](https://github.com/Ulink-Volunteer-Team/engageboard/wiki/Getting-Started) page.
 
 ## Frequently Asked Questions (FAQs)
 
