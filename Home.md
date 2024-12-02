@@ -16,6 +16,12 @@ To get started, you can follow the steps on the [Getting Started](https://github
 
 work in progress
 
+## Contributing
+
+We welcome contributions to help improve EngageBoard! Whether it's fixing bugs, adding features, or enhancing documentation, your support makes a difference.
+
+[Learn more about how to contribute](https://github.com/Ulink-Volunteer-Team/engageboard/wiki/Contributing).
+
 ---
 
 Last update: 30 Nov. 2024
