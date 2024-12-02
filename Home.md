@@ -10,7 +10,7 @@ EngageBoard acts as the graphical user interface for the [Volunteer Statistics &
 
 ## Getting Started
 
-To get started, check out the [Getting Started](getting-started/getting-started.md) page.
+To get started, check out the [Getting Started]() page.
 
 work in progress
 
