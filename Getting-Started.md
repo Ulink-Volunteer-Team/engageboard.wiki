@@ -26,7 +26,7 @@ This is an essential starting point for understanding how the system handles vol
 
 ## 3. Manage Recruitment Events
 
-Next, head to the [Recruitment](https://github.com/Ulink-Volunteer-Team/engageboard/wiki/Recruitment) page. Here, you'll learn how to:
+Next, head to the [Recruitments](https://github.com/Ulink-Volunteer-Team/engageboard/wiki/Recruitments) page. Here, you'll learn how to:
 
 - Search for recruitment events by ID or filter.  
 - Add or update recruitment records.  
